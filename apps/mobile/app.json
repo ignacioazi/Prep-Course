@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Paqueteria",
+    "slug": "paqueteria",
+    "version": "0.1.0",
+    "scheme": "paqueteria",
+    "orientation": "portrait",
+    "web": { "bundler": "metro", "output": "static" }
+  }
+}
